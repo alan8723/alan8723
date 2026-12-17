@@ -22,22 +22,16 @@ Profesor de programación, robótica y desarrollo de videojuegos(nivel inicial).
 </p>
 
 ### 🛠️ Stack & Herramientas
+<p align="left">
+  <img src="./assets/pill-react.png" alt="React" height="36" />
+  <img src="./assets/pill-nodejs.png" alt="Node.js" height="36" />
+  <img src="./assets/pill-mongodb.png" alt="MongoDB" height="36" />
+  <img src="./assets/pill-express.png" alt="Express" height="36" />
+  <img src="./assets/pill-javascript.png" alt="JavaScript" height="36" />
+  <img src="./assets/pill-arduino.png" alt="Arduino" height="36" />
+  <img src="./assets/pill-python.png" alt="Python" height="36" />
+  <img src="./assets/pill-git.png" alt="Git" height="36" />
+</p>
 
-<table>
-  <tr>
-    <td style="border-radius: 12px; padding: 8px 14px; border: 1px solid #30363d; background-color: #161b22;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="18" height="18" align="absmiddle" alt="React" />
-      &nbsp;<strong>React</strong>
-    </td>
-    <td style="border-radius: 12px; padding: 8px 14px; border: 1px solid #30363d; background-color: #161b22;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="18" height="18" align="absmiddle" alt="Node.js" />
-      &nbsp;<strong>Node.js</strong>
-    </td>
-    <td style="border-radius: 12px; padding: 8px 14px; border: 1px solid #30363d; background-color: #161b22;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="18" height="18" align="absmiddle" alt="MongoDB" />
-      &nbsp;<strong>MongoDB</strong>
-    </td>
-  </tr>
-</table>
 
 
