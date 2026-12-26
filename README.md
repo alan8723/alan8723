@@ -3,8 +3,7 @@
 Desarrollador **Full Stack** enfocado en **React, Node.js, Express y MongoDB**. 
 Profesor de programación, robótica y desarrollo de videojuegos(nivel inicial).
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=alan8723&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" alt="Alan's GitHub Stats" height="150" />
+
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alan8723&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" alt="Most Used Languages" height="150" />
 </p>
 
